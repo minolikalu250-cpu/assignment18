@@ -1,2 +1,1 @@
-print("Hello Git")
-print("New change added")
+print("Another change")
